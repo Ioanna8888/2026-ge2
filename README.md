@@ -114,6 +114,11 @@
 4.	Να εμφανίζονται η θέση και η ώρα των μετρήσεων των αισθητήρων.
 5.	Ο χρήστης να βρίσκει εύκολα οδηγίες προστασίας για την περιοχή του.
 
+#### Βιβλιογραφία
+1.	TeamProjectBJX (χ.χ.). FireMaps: Χάρτες πυρκαγιών. Google Play. Διαθέσιμο στο: https://play.google.com/store/apps/details?id=gr.TeamProjectBJX.firemaps&hl=el
+2.	Chris Zaikis (χ.χ.). FireGuard 112+. Google Play. Διαθέσιμο στο: https://play.google.com/store/apps/details?id=com.fireguard.weather&hl=el
+
+
 
 ### Ερώτημα 2 – Σενάριο χρήσης
 Παρουσιάστε το σενάριο χρήσης της εφαρμογής σας για δύο τουλάχιστον βασικούς χρήστες (περσόνες) της εφαρμογής.
