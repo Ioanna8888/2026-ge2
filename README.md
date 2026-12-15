@@ -680,5 +680,7 @@ To Bolt.new αποτελεί ένα ιδιαίτερα αποτελεσματι�
 
 #### Απάντηση
 Oι σύνδεσμοι για το pdf και το pptx της παρουσίασης
+
 pdf: https://github.com/sdy60-2026/firealert-report./blob/main/D_Parousiasi_FireAlert.pdf
+
 pptx: https://github.com/sdy60-2026/firealert-report./blob/main/D_Parousiasi_FireAlert.pptx
