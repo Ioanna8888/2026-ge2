@@ -292,6 +292,7 @@
 Παρακάτω παρατίθεται πως θα είναι το πρωτότυπο, στην περίπτωση της <b>Δαφνης</b>, η οποία θέλει να ενημερώνεται έγκαιρα, λόγω θεμάτων υγείας σε περίπτωση που υπάρξει κάποια πυρκαγιά κοντά της .
 
 Link του Lovable στο οποίο μπορούμε να δούμε την λειτουργία της συγκεκριμένης εφαρμογής 
+
 Link: https://screenshot-to-spark-7858.lovable.app/
 
 <img width="940" height="738" alt="εικόνα" src="https://github.com/user-attachments/assets/11306b83-9703-4e4b-a3dd-821678c7c9bf" />
@@ -304,31 +305,20 @@ FireAlert – Lovable – GitHub Repository : https://github.com/sdy60-2026/fire
 
 Για την ανάπτυξη του προσχεδίου βασιστήκαμε στο χαμηλής πιστότητας πρότυπο που αναπτύχθηκε στο figma στο προηγούμενο ερώτημα
 
-Ενδεικτικά παρατίθενται screen shot απο το προσχέδιο
+Ενδεικτικά παρατίθενται screenshot απο το προσχέδιο
 
-<p align="center">
-  <img src="images/Lovable_eik_2.jpg" width="300">
-</p>
+<img width="940" height="677" alt="εικόνα" src="https://github.com/user-attachments/assets/0fd2754a-c7c9-47e6-8514-a288f7a0adcc" />
 
-<p align="center">
   <em>Εικόνα14: Διαδραστικό πρωτότυπο της εφαρμογής FireAlert στο Lovable - Εισαγωγική Οθόνη.</em>
-</p>
 
-<p align="center">
-  <img src="images/Lovable_eik_3.jpg" width="300">
-</p>
+<img width="940" height="702" alt="εικόνα" src="https://github.com/user-attachments/assets/15f52ad0-8fbe-4d28-85a9-f373393e3340" />
 
-<p align="center">
-  <em>Εικόνα15: Διαδραστικό πρωτότυπο της εφαρμογής FireAlert στο Lovable - Κεντρική Οθόνη.</em>
-</p>
+ <em>Εικόνα15: Διαδραστικό πρωτότυπο της εφαρμογής FireAlert στο Lovable - Κεντρική Οθόνη.</em>
 
-<p align="center">
-  <img src="images/Lovable_eik_4.jpg" width="300">
-</p>
+<img width="940" height="727" alt="εικόνα" src="https://github.com/user-attachments/assets/c2206319-effd-4291-bb23-db8243784d17" />
 
-<p align="center">
-  <em>Εικόνα16: Διαδραστικό πρωτότυπο της εφαρμογής FireAlert στο Lovable - Οθόνη Οδηγιών.</em>
-</p>
+ <em>Εικόνα16: Διαδραστικό πρωτότυπο της εφαρμογής FireAlert στο Lovable - Οθόνη Οδηγιών.</em>
+
 
 Πάμε τώρα να δούμε πώς θα είναι το πρωτότυπο στην περίπτωση του <b>Νίκου</b> που είναι εθελοντής πυροπροστασίας.
 
@@ -338,37 +328,22 @@ FireAlert – Lovable – GitHub Repository : https://github.com/sdy60-2026/fire
 
 Μεταφέραμε τον πηγαίο κώδικα σε αποθετήριο του GitHub και δημιουργήσαμε έναν ανεξάρτητο κλάδο (branch), με την ονομασία github-pages. Στη συνέχεια, προσαρμόσαμε τη διαμόρφωση του TanStack Start σε λειτουργία Single Page Application (SPA), τροποποιήσαμε τις απαραίτητες διαδρομές και υλοποιήσαμε έναν αυτοματοποιημένο μηχανισμό μεταγλώττισης και δημοσίευσης μέσω GitHub Actions. Επιπλέον, πριν από τη δημόσια διάθεση του αποθετηρίου, πραγματοποιήσαμε προληπτικό έλεγχο ασφαλείας με το εργαλείο Gitleaks
 
-<p align="center">
-  <img src="images/Lovable_eik_5.jpg" width="300">
-</p>
+<img width="940" height="700" alt="εικόνα" src="https://github.com/user-attachments/assets/008b0b2c-6546-466a-bcab-a11932ed4e79" />
 
-<p align="center">
-  <em>Εικόνα17: Διαδραστικό πρωτότυπο της εφαρμογής FireAlert στο Lovable - Εισαγωγική Οθόνη.</em>
-</p>
+<em>Εικόνα 17: Διαδραστικό πρωτότυπο της εφαρμογής FireAlert στο Lovable - Εισαγωγική Οθόνη.</em>
 
-<p align="center">
-  <img src="images/Lovable_eik_6.jpg" width="300">
-</p>
+<img width="940" height="692" alt="εικόνα" src="https://github.com/user-attachments/assets/f5137576-01ec-4e2d-83f8-815405d4c33e" />
 
-<p align="center">
-  <em>Εικόνα18: Διαδραστικό πρωτότυπο της εφαρμογής FireAlert στο Lovable - Κεντρική Οθόνη.</em>
-</p>
+<em>Εικόνα 18: Διαδραστικό πρωτότυπο της εφαρμογής FireAlert στο Lovable - Κεντρική Οθόνη.</em>
 
-<p align="center">
-  <img src="images/Lovable_eik_7.jpg" width="300">
-</p>
+<img width="940" height="698" alt="εικόνα" src="https://github.com/user-attachments/assets/f385fd14-3cce-4cb1-b729-0998edc8a6c5" />
 
-<p align="center">
-  <em>Εικόνα18: Διαδραστικό πρωτότυπο της εφαρμογής FireAlert στο Lovable - Κεντρική Οθόνη2.</em>
-</p>
+<em>Εικόνα 19: Διαδραστικό πρωτότυπο της εφαρμογής FireAlert στο Lovable - Κεντρική Οθόνη2.</em>
 
-<p align="center">
-  <img src="images/Lovable_eik_8.jpg" width="300">
-</p>
+<img width="940" height="715" alt="εικόνα" src="https://github.com/user-attachments/assets/47ae62e5-c40d-48fe-8767-882ee9594ccc" />
 
-<p align="center">
-  <em>Εικόνα18: Διαδραστικό πρωτότυπο της εφαρμογής FireAlert στο Lovable - Οθόνη Οδηγιών.</em>
-</p>
+<em>Εικόνα 20: Διαδραστικό πρωτότυπο της εφαρμογής FireAlert στο Lovable - Οθόνη Οδηγιών.</em>
+
 
 Σε αυτήν τη υλοποίηση βλέπουμε ότι στο Νίκο εμφανίζεται η ειδοποίηση, να ενημερώσει άμεσα τον υπεύθυνο της εθελοντικής ομάδας του, έτσι ώστε να λάβει επιπλέον ενημέρωση ή οδηγίες για το πώς θα κινηθεί από τότε και μετά
 
@@ -386,7 +361,7 @@ https://github.com/sdy60-2026/firealert-volunteer/tree/github-pages
 Αυτοματοποιημένη διαδικασία build και deployment
 https://github.com/ManousosValirakis/firealert-volunteer/actions
 
-➔	Εμπειρική αξιολόγηση του εργαλείου Lovable
+Εμπειρική αξιολόγηση του εργαλείου Lovable
 
 Κατά τη διαδικασία αξιολόγησης διαπιστώσαμε ότι το Lovable έχει τη δυνατότητα να μετατρέπει περιγραφές σε φυσική γλώσσα σε λειτουργικό και διαδραστικό λογισμικό, αξιοποιώντας υπάρχουσες βιβλιοθήκες και σύγχρονες τεχνολογίες ανάπτυξης διαδικτυακών εφαρμογών.
 
@@ -430,13 +405,10 @@ https://github.com/ManousosValirakis/firealert-volunteer/actions
 
 Link: https://firealert-academic-p-4nuc.bolt.host/
 
-<p align="center">
-  <img src="images/Bolt_eik_1.jpg" width="300">
-</p>
+<img width="940" height="898" alt="εικόνα" src="https://github.com/user-attachments/assets/bcecf313-0e7e-47f0-9161-77587998b30e" />
 
-<p align="center">
-  <em>Εικόνα19: Διαδραστικό πρωτότυπο της εφαρμογής FireAlert στο Bolt.new .</em>
-</p>
+<em>Εικόνα 21: Διαδραστικό πρωτότυπο της εφαρμογής FireAlert στο Bolt.new .</em>
+
 
 To link του github στο ομαδικό αποθετήριο είναι το 
 
@@ -444,21 +416,14 @@ Link: https://github.com/sdy60-2026/firealert-bolt?utm_source
 
 Παραθέτουμε επιπλέον screenshots απο την δημιουργία του Bolt.new, για το σενάριο της Δάφνης.
 
-<p align="center">
-  <img src="images/Bolt_eik_2.jpg" width="300">
-</p>
+<img width="940" height="956" alt="εικόνα" src="https://github.com/user-attachments/assets/60333f1c-c66c-4e0e-9da4-93c97869eaea" />
 
-<p align="center">
-  <em>Εικόνα20: Διαδραστικό πρωτότυπο της εφαρμογής FireAlert στο Bolt.new - Κεντρική Οθόνη .</em>
-</p>
+ <em>Εικόνα22: Διαδραστικό πρωτότυπο της εφαρμογής FireAlert στο Bolt.new - Κεντρική Οθόνη .</em>
 
-<p align="center">
-  <img src="images/Bolt_eik_3.jpg" width="300">
-</p>
+<img width="940" height="988" alt="εικόνα" src="https://github.com/user-attachments/assets/7cf54c62-5366-4e47-9598-9dd9244fe04d" />
 
-<p align="center">
-  <em>Εικόνα20: Διαδραστικό πρωτότυπο της εφαρμογής FireAlert στο Bolt.new - Οθόνη Οδηγιών .</em>
-</p>
+<em>Εικόνα 23: Διαδραστικό πρωτότυπο της εφαρμογής FireAlert στο Bolt.new - Οθόνη Οδηγιών .</em>
+
 
 Κατά το δεύτερο σενάριο τώρα, αυτό του <b>Νίκου</b>, εργαστήκαμε αναλόγως ακολουθώντας τις σχεδιαστικές προδιαγραφές του πρωτοτύπου χαμηλής πιστότητας που δημιουργήθηκε στο Figma κατά το Μέρος Β της εργασίας.
 
@@ -468,31 +433,20 @@ Link: https://github.com/sdy60-2026/firealert-bolt?utm_source
 
 ●	[Πηγαίος κώδικας και τεκμηρίωση – Ομαδικό αποθετήριο GitHub](https://github.com/sdy60-2026/firealert-volunteer-bolt)
 
-<p align="center">
-  <img src="images/Bolt_eik_4.jpg" width="300">
-</p>
+<img width="940" height="733" alt="εικόνα" src="https://github.com/user-attachments/assets/d634c3a4-0f24-4590-8d0c-9d73b6438772" />
 
-<p align="center">
-  <em>Εικόνα21: Διαδραστικό πρωτότυπο της εφαρμογής FireAlert στο Bolt.new - Σενάριο Νίκου .</em>
-</p>
+<em>Εικόνα 24: Διαδραστικό πρωτότυπο της εφαρμογής FireAlert στο Bolt.new - Σενάριο Νίκου .</em>
 
-<p align="center">
-  <img src="images/Bolt_eik_5.jpg" width="300">
-</p>
+<img width="329" height="658" alt="εικόνα" src="https://github.com/user-attachments/assets/17a52682-1b64-4041-ae6b-13842eadcaf0" />
 
-<p align="center">
-  <em>Εικόνα22: Διαδραστικό πρωτότυπο της εφαρμογής FireAlert στο Bolt.new - Κεντρική Οθόνη .</em>
-</p>
+<em>Εικόνα 25: Διαδραστικό πρωτότυπο της εφαρμογής FireAlert στο Bolt.new - Κεντρική Οθόνη .</em>
 
-<p align="center">
-  <img src="images/Bolt_eik_6.jpg" width="300">
-</p>
+<img width="329" height="654" alt="εικόνα" src="https://github.com/user-attachments/assets/7ce4938d-9463-4328-85b2-3d8ca21cb3c3" />
 
-<p align="center">
-  <em>Εικόνα23: Διαδραστικό πρωτότυπο της εφαρμογής FireAlert στο Bolt.new - Οδηγίες Προστασίας Εθελοντή .</em>
-</p>
+<em>Εικόνα 26: Διαδραστικό πρωτότυπο της εφαρμογής FireAlert στο Bolt.new - Οδηγίες Προστασίας Εθελοντή .</em>
 
-➔	Εμπειρική αξιολόγηση του εργαλείου Bolt.new
+
+Εμπειρική αξιολόγηση του εργαλείου Bolt.new
 
 To Bolt.new αποτελεί ένα ιδιαίτερα αποτελεσματικό εργαλείο για την ταχεία ανάπτυξη διαδραστικών πρωτοτύπων εφαρμογών, με τη χρήση μεγάλων γλωσσικών μοντέλων (LLMs). 
 
