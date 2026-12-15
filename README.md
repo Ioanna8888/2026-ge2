@@ -220,7 +220,7 @@
 
 <img width="392" height="744" alt="εικόνα" src="https://github.com/user-attachments/assets/00b54afc-d716-41de-a572-45072fb52db5" />
 
-*Εικόνα12: Οθόνη ενημέρωσης για επίσημες προειδοποιήσεις, χωρίς πραγματική σύνδεση με το σύστημα 112.*
+*Εικόνα 12: Οθόνη ενημέρωσης για επίσημες προειδοποιήσεις, χωρίς πραγματική σύνδεση με το σύστημα 112.*
 
 [Σχεδίαση οθονών χαμηλής πιστότητας στο Figma – Σενάριο Νίκου](https://www.figma.com/design/9MOBlBP3wFAyOIJQRYEyWf/%CE%A3%CE%94%CE%A560-%E2%80%93-%CE%93%CE%952-%E2%80%93-%CE%A0%CF%81%CF%89%CF%84%CF%8C%CF%84%CF%85%CF%80%CE%BF-%CE%A0%CF%81%CE%BF%CF%83%CF%84%CE%B1%CF%83%CE%AF%CE%B1%CF%82-%CE%B1%CF%80%CF%8C-%CE%A0%CF%85%CF%81%CE%BA%CE%B1%CE%B3%CE%B9%CE%AD%CF%82?node-id=44-2&t=6y9x0mdPsBYYnwRb-0)
 
@@ -293,7 +293,7 @@
 
 Link του Lovable στο οποίο μπορούμε να δούμε την λειτουργία της συγκεκριμένης εφαρμογής 
 
-Link: https://screenshot-to-spark-7858.lovable.app/
+<img width="940" height="738" alt="εικόνα" src="https://github.com/user-attachments/assets/11306b83-9703-4e4b-a3dd-821678c7c9bf" />
 
 <p align="center">
   <img src="images/Lovable_eik_1.jpg" width="300">
