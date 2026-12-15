@@ -86,9 +86,9 @@
 
 #### Σύνδεσμοι:
 
-•	Προβολή εικόνας στην ομαδική ιστοσελίδα
+•	[Προβολή εικόνας στην ομαδική ιστοσελίδα](https://sdy60-2026.github.io/site/figure/interactive-map-touch/)
 
-•	Αρχείο Markdown στο GitHub
+•	[Αρχείο Markdown στο GitHub](https://github.com/sdy60-2026/figure/blob/master/interactive-map-touch.md)
 
 #### Εικόνα Private Tracker (Καταγραφή διαδρομής GPS)
 
@@ -96,18 +96,18 @@
 
 #### Σύνδεσμοι:
 
-•	Προβολή εικόνας στην ομαδική ιστοσελίδα
+•	[Προβολή εικόνας στην ομαδική ιστοσελίδα](https://sdy60-2026.github.io/site/figure/location-sharing-mobile/)
 
-•	Αρχείο Markdown στο GitHub
+•	[Αρχείο Markdown στο GitHub](https://github.com/sdy60-2026/figure/blob/master/location-sharing-mobile.md)
 
 Για κάθε εικόνα δημιουργήθηκε αρχείο Markdown με τίτλο, λεζάντα, κατηγορίες, ετικέτες και πληροφορίες για την πηγή και την άδεια χρήσης. Προστέθηκαν επίσης οι αντίστοιχες εικόνες και μικρογραφίες πλάτους 160 pixels.
 Αιτήματα ενσωμάτωσης (Pull Requests)
 
-•	PR #4 – Προσθήκη δύο νέων εικόνων
+•	[PR #4 – Προσθήκη δύο νέων εικόνων](https://github.com/sdy60-2026/figure/pull/4)
 
-•	PR #7 – Βελτίωση κατηγοριών και ετικετών
+•	[PR #7 – Βελτίωση κατηγοριών και ετικετών](https://github.com/sdy60-2026/figure/pull/7)
 
-•	PR #9 – Τεκμηρίωση πηγών και αδειών χρήσης
+•	[PR #9 – Τεκμηρίωση πηγών και αδειών χρήσης](https://github.com/sdy60-2026/figure/pull/9)
 
 
 #### Παραδοτέο Α2 
@@ -120,9 +120,9 @@
 
 #### Σύνδεσμοι:
 
-•	Προβολή χρονολογίου στην ομαδική ιστοσελίδα
+•	[Προβολή χρονολογίου στην ομαδική ιστοσελίδα](https://sdy60-2026.github.io/site/timeline/ioanna-mobile-spatial-interaction/)
 
-•	Αρχείο Markdown στο GitHub
+•	[Αρχείο Markdown στο GitHub](https://github.com/sdy60-2026/site/blob/master/_timeline/ioanna-mobile-spatial-interaction.md)
 
 #### Διαφάνειες   Διάδραση με τη γεωγραφική θέση στον κινητό υπολογισμό
 
@@ -130,9 +130,9 @@
 
 #### Σύνδεσμοι:
 
-•	Προβολή διαφανειών στην ομαδική ιστοσελίδα
+•	[Προβολή διαφανειών στην ομαδική ιστοσελίδα](https://sdy60-2026.github.io/site/slides/ioanna-location-interaction-slides/)
 
-•	Αρχείο Markdown στο GitHub
+•	[Αρχείο Markdown στο GitHub](https://github.com/sdy60-2026/site/blob/master/_slides/ioanna-location-interaction-slides.md)
 
 #### Γκαλερί  Ο άνθρωπος και η τοποθεσία: από την πλοήγηση στην ιδιωτικότητα
    
@@ -140,23 +140,23 @@
 
 #### Σύνδεσμοι:
 
-•	Προβολή γκαλερί στην ομαδική ιστοσελίδα
+•	[Προβολή γκαλερί στην ομαδική ιστοσελίδα](https://sdy60-2026.github.io/site/gallery/ioanna-mobile-location-gallery/)
 
-•	Αρχείο Markdown στο GitHub
+•	[Αρχείο Markdown στο GitHub](https://github.com/sdy60-2026/site/blob/master/_gallery/ioanna-mobile-location-gallery.md)
 
 Για τη δημιουργία των παραδοτέων χρησιμοποιήθηκαν αρχεία Markdown, στα οποία ορίστηκαν οι τίτλοι, οι περιγραφές και οι εικόνες. Το περιεχόμενο υποβλήθηκε μέσω Pull Request και ενσωματώθηκε στο κοινό αποθετήριο της τάξης.
 
 Αίτημα ενσωμάτωσης (Pull Request):
 
-•	PR #12 – Προσθήκη χρονολογίου, διαφανειών και γκαλερί
+•	[PR #12 – Προσθήκη χρονολογίου, διαφανειών και γκαλερί](https://github.com/sdy60-2026/site/pull/12)
 
 #### Σύνδεσμοι ιστοσελίδων:
 
-•	Προσωπική ιστοσελίδα
+•	[Προσωπική ιστοσελίδα](https://ioanna-pibook-sdy60.netlify.app/)
 
-•	Ομαδική ιστοσελίδα
+•	[Ομαδική ιστοσελίδα](https://sdy60-2026.github.io/site/)
 
-•	Ομαδικό αποθετήριο GitHub
+•	[Ομαδικό αποθετήριο GitHub](https://github.com/sdy60-2026/site)
 
 ## Μέρος B – Σχεδίαση (Μικρές ομάδες): 20 μονάδες
 
